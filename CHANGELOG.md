@@ -1,0 +1,25 @@
+# Changelog
+
+## 0.1.1 (2026-12-13)
+
+Renamed from ICKB to Who to Ask. The plugin is now `who-to-ask` and the skills are `who-to-ask-setup`, `-interview`, `-import`, `-find` and `-maintain`.
+
+Fixes from testing on ten synthetic employees in three organizations.
+
+- `who-to-ask-setup` waits for the taxonomy to be reviewed before creating files, keeps the first taxonomy smaller, marks terms it added from general knowledge with `(check)`, and never uses colons in term names.
+- `who-to-ask-interview` waits for a clear yes before starting, asks for the person's full name, maps only taxonomy terms the person's answers support, and lists the rest as questions. A maintainer can record an approval the person gave in person after reading the whole draft.
+- `who-to-ask-import` maps fewer, better-supported terms and doesn't settle conflicting dates or titles on its own.
+- `who-to-ask-find` gives only reasons a profile states, uses one fit label per person, caps resume-only evidence at partial, and doesn't name people whose profiles are still drafts.
+- `who-to-ask-maintain` confirms before deleting a profile, deletes only inside the knowledge base, and asks before adding new taxonomy terms to someone's approved profile.
+- Profile format: rules that keep frontmatter valid YAML.
+- New icon (PNG and SVG).
+
+## 0.1.0 (2026-12-12)
+
+First release.
+
+- Five skills: `who-to-ask-setup`, `who-to-ask-interview`, `who-to-ask-import`, `who-to-ask-find`, `who-to-ask-maintain`.
+- Profile format, taxonomy rules, and interview question bank as shared references.
+- Starter taxonomy, profile and consent templates, knowledge base README template.
+- Example knowledge base with one fictional profile.
+- Framework document, version 0.2.

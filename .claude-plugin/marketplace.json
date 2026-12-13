@@ -1,0 +1,15 @@
+{
+  "name": "bastean-ai",
+  "description": "Free AI skills from Bastean AI.",
+  "owner": {
+    "name": "Bastean AI",
+    "url": "https://bastean.com"
+  },
+  "plugins": [
+    {
+      "name": "who-to-ask",
+      "source": "./",
+      "description": "Who to Ask, an intellectual capital knowledge base: capture what people know as Markdown profiles and answer \"who knows about X?\""
+    }
+  ]
+}
