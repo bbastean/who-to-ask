@@ -13,6 +13,7 @@ Fixes from testing on ten synthetic employees in three organizations.
 - `who-to-ask-maintain` confirms before deleting a profile, deletes only inside the knowledge base, and asks before adding new taxonomy terms to someone's approved profile.
 - Profile format: rules that keep frontmatter valid YAML.
 - New icon (PNG and SVG).
+- All five skill descriptions now say they work with an intellectual capital knowledge base.
 
 ## 0.1.0 (2026-12-12)
 
