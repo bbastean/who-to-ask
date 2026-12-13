@@ -8,6 +8,8 @@
   },
   "homepage": "https://github.com/bbastean/who-to-ask",
   "repository": "https://github.com/bbastean/who-to-ask",
+  "supportUrl": "https://github.com/bbastean/who-to-ask/issues",
+  "documentationUrl": "https://github.com/bbastean/who-to-ask#readme",
   "license": "MIT",
   "keywords": [
     "knowledge management",
