@@ -43,7 +43,7 @@ The plugin works best where Claude can read and write a folder on your computer 
 
 ### Claude.ai (web and mobile)
 
-Download the skill zips from the [latest release](https://github.com/bbastean/who-to-ask/releases/latest) (or run `bash scripts/package-skills.sh` to build them into `dist/`), and upload each one as a custom skill in Claude's settings. Without folder access, Claude will give you each profile as a file to save, and you add profiles to a Claude Project's files so it can search them.
+Download the skill zips from the [latest release](https://github.com/bbastean/who-to-ask/releases/latest) (or build them yourself; see [docs/maintaining.md](docs/maintaining.md)), and upload each one as a custom skill in Claude's settings. Without folder access, Claude will give you each profile as a file to save, and you add profiles to a Claude Project's files so it can search them.
 
 ### Other AI assistants
 
@@ -105,12 +105,12 @@ The consent template in `skills/who-to-ask-setup/assets/` is a plain-language st
 .claude-plugin/        plugin and marketplace manifests
 skills/                the five skills, each self-contained
 shared/                canonical copies of the reference files used by several skills
-scripts/               sync-shared.sh copies shared/ into each skill; package-skills.sh builds zips
 docs/framework.md      the full Who to Ask framework
+docs/maintaining.md    syncing shared/ into the skills, and building zips
 examples/              a small fictional knowledge base
 ```
 
-Edit reference files in `shared/`, then run `bash scripts/sync-shared.sh`. Each skill carries its own copy so it still works when uploaded on its own.
+Edit reference files in `shared/`, then copy them into the skills as described in [docs/maintaining.md](docs/maintaining.md). Each skill carries its own copy so it still works when uploaded on its own.
 
 ## About
 
