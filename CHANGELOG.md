@@ -3,6 +3,7 @@
 ## Unreleased
 
 - The import and interview skill descriptions now name the intellectual capital knowledge base, like the other three.
+- New icon: a question mark whose dot is a person.
 
 ## 0.1.1 (2026-12-13)
 
