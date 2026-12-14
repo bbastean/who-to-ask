@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The import and interview skill descriptions now name the intellectual capital knowledge base, like the other three.
+
 ## 0.1.1 (2026-12-13)
 
 Renamed from ICKB to Who to Ask. The plugin is now `who-to-ask` and the skills are `who-to-ask-setup`, `-interview`, `-import`, `-find` and `-maintain`.

@@ -1,6 +1,6 @@
 ---
 name: who-to-ask-import
-description: Drafts or updates a knowledge profile from a resume or CV, a LinkedIn profile PDF or data export, or a person's public work such as articles, talks, patents, or open-source projects. Use when someone shares a resume or LinkedIn export to add a person to the expertise knowledge base, or asks to add documents or public work to an existing profile.
+description: Drafts or updates a knowledge profile in an intellectual capital knowledge base from a resume or CV, a LinkedIn profile PDF or data export, or a person's public work such as articles, talks, patents, or open-source projects. Use when someone shares a resume or LinkedIn export to add a person to the expertise knowledge base, or asks to add documents or public work to an existing profile.
 license: MIT
 metadata:
   author: Bastean AI

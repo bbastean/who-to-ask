@@ -1,6 +1,6 @@
 ---
 name: who-to-ask-interview
-description: Interviews a person about their work experience and expertise, then drafts their knowledge profile as a Markdown file for them to review and approve. Also turns an existing interview transcript or written answers into a profile, and runs the exit version for someone leaving. Use when someone wants to capture their own or a colleague's expertise, record what a departing employee knows, or process an expertise interview transcript.
+description: Interviews a person about their work experience and expertise, then drafts their profile for an intellectual capital knowledge base as a Markdown file for them to review and approve. Also turns an existing interview transcript or written answers into a profile, and runs the exit version for someone leaving. Use when someone wants to capture their own or a colleague's expertise, record what a departing employee knows, or process an expertise interview transcript.
 license: MIT
 metadata:
   author: Bastean AI
