@@ -4,6 +4,7 @@
 
 - The import and interview skill descriptions now name the intellectual capital knowledge base, like the other three.
 - New icon: a question mark whose dot is a person.
+- The maintenance scripts are now commands in `docs/maintaining.md`, since the Claude directory doesn't accept script files.
 
 ## 0.1.1 (2026-12-13)
 
