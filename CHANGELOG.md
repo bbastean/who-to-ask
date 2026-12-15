@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The README and docs no longer carry setup or shell commands, which the Claude directory's automated review turns away. Setup steps now live in each GitHub release's notes, and docs/maintaining.md describes the maintenance steps in words.
+
 ## 0.1.3 (2026-12-15)
 
 - Removed the unused SVG copy of the icon, which the directory's automated review can't check, and pointed plugin.json's `icon` field at the PNG.

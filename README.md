@@ -26,32 +26,17 @@ Each person gets one Markdown file with YAML frontmatter for structured facts (r
 
 Every claim carries a source marker, such as `[interview 2026-03]`, `[resume]`, or `[inferred]`, so anyone can see where it came from. The person reviews and approves their profile before anyone else sees it. See [`examples/knowledge-base/`](examples/knowledge-base/) for a fictional example, and [`docs/framework.md`](docs/framework.md) for the full framework.
 
-## Install
+## Get it
 
-### Claude Code and the Claude desktop app
+Who to Ask is a plugin for Claude Code and the Claude desktop app, and a set of five skills for Claude.ai and other assistants. The setup steps for each are in the notes of the [latest release](https://github.com/bbastean/who-to-ask/releases/latest), and each release has the five skill zips attached.
 
-Add this repository as a plugin marketplace, then install the plugin:
-
-```
-/plugin marketplace add bbastean/who-to-ask
-/plugin install who-to-ask@bastean-ai
-```
-
-From a terminal, the same thing is `claude plugin marketplace add bbastean/who-to-ask` followed by `claude plugin install who-to-ask@bastean-ai`.
-
-The plugin works best where Claude can read and write a folder on your computer (Claude Code, or Cowork in the desktop app), because it can then keep profiles up to date itself.
-
-### Claude.ai (web and mobile)
-
-Download the skill zips from the [latest release](https://github.com/bbastean/who-to-ask/releases/latest) (or build them yourself; see [docs/maintaining.md](docs/maintaining.md)), and upload each one as a custom skill in Claude's settings. Without folder access, Claude will give you each profile as a file to save, and you add profiles to a Claude Project's files so it can search them.
-
-### Other AI assistants
+The plugin works best where Claude can read and write a folder on your computer (Claude Code, or Cowork in the desktop app), because it can then keep profiles up to date itself. On Claude.ai, Claude gives you each profile as a file to save, and you add profiles to a Claude Project's files so it can search them.
 
 The skills follow the open [Agent Skills](https://agentskills.io) format: each is a folder with a `SKILL.md` file and plain Markdown references, with no tool-specific code. Several other assistants can load them directly, and the rest can use them as pasted instructions with some loss. See [Using Who to Ask with other assistants](#using-who-to-ask-with-other-assistants) below.
 
 ## Quick start
 
-1. Install the plugin and open a folder where the knowledge base should live.
+1. Add the plugin and open a folder where the knowledge base should live.
 2. Say "Set up a Who to Ask knowledge base." Answer the questions and adjust the taxonomy it proposes.
 3. Have the consent template reviewed by someone qualified for your country and employment arrangements.
 4. Interview two or three volunteers: "Interview me for the knowledge base." Fix whatever feels wrong about the process before going wider.
@@ -66,7 +51,7 @@ As of December 2026, support for the Agent Skills format looks like this. Check 
 
 | Assistant | How to load Who to Ask | Notes |
 |---|---|---|
-| Claude Code, Claude desktop app | Install as a plugin (above) | Full support, including folder access |
+| Claude Code, Claude desktop app | Add as a plugin (see above) | Full support, including folder access |
 | Claude.ai | Upload each skill zip as a custom skill | Skills load automatically; no folder access, so you save files yourself |
 | OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot (VS Code) | Copy the five folders from `skills/` into the tool's skills folder (each tool documents its own path) | These read `SKILL.md` natively and have folder access |
 | Gemini app | Upload each skill zip, or the `SKILL.md`, as a Skill | Google replaced Gems with Skills that use the `SKILL.md` format, rolling out to personal accounts from late 2026 and to Workspace accounts in 2027. No folder access |
