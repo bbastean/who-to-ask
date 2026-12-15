@@ -291,7 +291,7 @@ There are five possible sources for a profile. Only the interview is essential; 
 
 The interview is a conversation built around a fixed question bank (Appendix A). It can run in one of three ways:
 
-- **Claude interviews the person directly.** The person opens Claude with the plugin installed and answers questions in chat or by voice. Claude asks follow-ups, then drafts the profile. This costs nothing beyond the subscription and needs no coordinator.
+- **Claude interviews the person directly.** The person opens Claude with the plugin added and answers questions in chat or by voice. Claude asks follow-ups, then drafts the profile. This costs nothing beyond the subscription and needs no coordinator.
 - **A colleague interviews, Claude processes.** A coordinator runs the conversation on a video call with transcription turned on, then gives the transcript to Claude to draft the profile.
 - **Self-guided written answers.** The person fills in the question bank in a document, and Claude drafts from it. Fastest, but answers tend to be shorter and less specific.
 
