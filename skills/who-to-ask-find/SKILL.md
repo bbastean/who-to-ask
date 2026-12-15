@@ -4,7 +4,7 @@ description: Answers "who knows about X?" by searching a Who to Ask intellectual
 license: MIT
 metadata:
   author: Bastean AI
-  version: "0.1.2"
+  version: "0.1.3"
   framework: "Who to Ask 0.1"
 ---
 

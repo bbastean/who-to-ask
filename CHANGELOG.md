@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3 (2026-12-15)
+
+- Removed the unused SVG copy of the icon, which the directory's automated review can't check, and pointed plugin.json's `icon` field at the PNG.
+
 ## 0.1.2 (2026-12-15)
 
 - The directory and Claude Code now show the name as "Who to Ask" (`displayName`).
