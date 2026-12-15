@@ -1,6 +1,7 @@
 {
   "name": "who-to-ask",
-  "version": "0.1.1",
+  "displayName": "Who to Ask",
+  "version": "0.1.2",
   "description": "An intellectual capital knowledge base for any organization. Capture what the people in your organization know as plain Markdown profiles, then find the right person to ask. Five skills: set up a knowledge base, interview someone, import a resume or LinkedIn export, find expertise, and keep profiles current.",
   "author": {
     "name": "Bastean AI",
@@ -10,6 +11,7 @@
   "repository": "https://github.com/bbastean/who-to-ask",
   "supportUrl": "https://github.com/bbastean/who-to-ask/issues",
   "documentationUrl": "https://github.com/bbastean/who-to-ask#readme",
+  "privacyPolicyUrl": "https://github.com/bbastean/who-to-ask/blob/main/PRIVACY.md",
   "license": "MIT",
   "keywords": [
     "knowledge management",

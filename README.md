@@ -89,7 +89,7 @@ Profiles contain personal information. The skills are written to protect it, and
 - Anyone can have their profile deleted at any time.
 - Content passes through your AI provider's service under your account's terms. Check that fits your data policies.
 
-The consent template in `skills/who-to-ask-setup/assets/` is a plain-language starting point, not legal advice.
+The consent template in `skills/who-to-ask-setup/assets/` is a plain-language starting point, not legal advice. See [PRIVACY.md](PRIVACY.md) for the plugin's privacy policy.
 
 ## Limits
 
