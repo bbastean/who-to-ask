@@ -16,7 +16,7 @@ Nothing. Bastean AI does not receive, see, store or sell any information you or 
 
 - **Your knowledge base folder.** Profiles, drafts, requests and the taxonomy are plain files in a folder you choose, on your computer, a shared drive, a Git repository or similar. You control that folder, who can read it, and how long files are kept.
 - **Your AI provider.** When you use the skills, the content of your conversation and any files the assistant reads pass through your AI provider's service (for example Anthropic, if you use Claude) under the terms of your account with that provider. Bastean AI is not a party to that. Check that your provider's terms and your account settings fit your organization's data policies.
-- **Web search, if you allow it.** `who-to-ask-import` can look up a person's public work. It uses your assistant's own web search tool, only when you ask it to, and only for the person you name.
+- **Web search, if you allow it.** `who-to-ask-import` can look up a person's public work. It uses your assistant's own web search tool, only if the person agrees, and records that consent in their profile.
 
 ## Personal information in profiles
 
