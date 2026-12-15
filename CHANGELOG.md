@@ -1,6 +1,9 @@
 # Changelog
 
-## Unreleased
+## 0.1.2 (2026-12-15)
+
+- The directory and Claude Code now show the name as "Who to Ask" (`displayName`).
+- Added a privacy policy (`PRIVACY.md`), linked from plugin.json and the README.
 
 - The import and interview skill descriptions now name the intellectual capital knowledge base, like the other three.
 - New icon: a question mark whose dot is a person.
