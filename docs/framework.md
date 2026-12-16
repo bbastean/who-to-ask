@@ -1,17 +1,17 @@
 ---
 title: Who to Ask Framework
-version: 0.2
-date: 2026-12-12
+version: 0.2.1
+date: 2026-12-16
 author: Bastean AI
 status: Framework behind the Who to Ask skills in this repository
-license: MIT (see LICENSE)
+license: Apache-2.0 (see LICENSE and NOTICE)
 ---
 
 # Who to Ask Framework
 
 Who to Ask is an intellectual capital knowledge base: a way to record what the people in an organization know and find the right person to ask. It was first drafted under the working name Intellectual Capital Knowledge Base (ICKB).
 
-Version 0.2. December 2026.
+Version 0.2.1. December 2026.
 
 ## 1. What this is
 
@@ -612,3 +612,4 @@ Name: ____________________  Date: ____________
 |---|---|---|
 | 0.1 | 2026-12-12 | First general framework, adapted from a client-specific plan. |
 | 0.2 | 2026-12-12 | Skill names finalized; `drafts/` folder added so unapproved profiles stay out of search; MIT license. |
+| 0.2.1 | 2026-12-16 | License changed from MIT to Apache 2.0, with a NOTICE file. |
