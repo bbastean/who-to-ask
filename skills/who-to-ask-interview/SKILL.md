@@ -1,10 +1,10 @@
 ---
 name: who-to-ask-interview
 description: Interviews a person about their work experience and expertise, then drafts their profile for an intellectual capital knowledge base as a Markdown file for them to review and approve. Also turns an existing interview transcript or written answers into a profile, and runs the exit version for someone leaving. Use when someone wants to capture their own or a colleague's expertise, record what a departing employee knows, or process an expertise interview transcript.
-license: MIT
+license: Apache-2.0
 metadata:
   author: Bastean AI
-  version: "0.1.3"
+  version: "0.1.4"
   framework: "Who to Ask 0.1"
 ---
 

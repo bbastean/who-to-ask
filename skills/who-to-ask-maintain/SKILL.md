@@ -1,10 +1,10 @@
 ---
 name: who-to-ask-maintain
 description: Keeps a Who to Ask intellectual capital knowledge base current. Runs a 10-minute check-in to update someone's profile, adds a story after a project, records role and status changes and departures, lists stale or incomplete profiles, deletes profiles on request, and reviews pending taxonomy suggestions. Use when someone asks to update a knowledge profile, check which profiles are out of date, mark someone as leaving, remove a profile, or clean up the expertise taxonomy.
-license: MIT
+license: Apache-2.0
 metadata:
   author: Bastean AI
-  version: "0.1.3"
+  version: "0.1.4"
   framework: "Who to Ask 0.1"
 ---
 

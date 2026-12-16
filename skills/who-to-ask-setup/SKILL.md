@@ -1,10 +1,10 @@
 ---
 name: who-to-ask-setup
 description: Sets up a new Who to Ask intellectual capital knowledge base (an expertise knowledge base) in a folder, with the folder structure, a README, profile and consent templates, and a first expertise taxonomy adapted to the organization's own work. Use when someone wants to start recording who knows what in their team or organization, or asks to create or rework the expertise taxonomy.
-license: MIT
+license: Apache-2.0
 metadata:
   author: Bastean AI
-  version: "0.1.3"
+  version: "0.1.4"
   framework: "Who to Ask 0.1"
 ---
 

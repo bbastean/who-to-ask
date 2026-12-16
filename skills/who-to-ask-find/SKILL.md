@@ -1,10 +1,10 @@
 ---
 name: who-to-ask-find
 description: Answers "who knows about X?" by searching a Who to Ask intellectual capital knowledge base of Markdown expertise profiles, and returns the best-matched people with fit (strong, partial, or stretch), cited reasons, gaps, and how to reach them. Also summarizes what one person knows, suggests a small group for a project, and shows where the organization lacks expertise. Use when someone asks who in their organization knows about a topic, who could help with a problem, what a colleague knows, or where expertise is thin.
-license: MIT
+license: Apache-2.0
 metadata:
   author: Bastean AI
-  version: "0.1.3"
+  version: "0.1.4"
   framework: "Who to Ask 0.1"
 ---
 

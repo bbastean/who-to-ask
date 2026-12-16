@@ -1,10 +1,10 @@
 ---
 name: who-to-ask-import
 description: Drafts or updates a knowledge profile in an intellectual capital knowledge base from a resume or CV, a LinkedIn profile PDF or data export, or a person's public work such as articles, talks, patents, or open-source projects. Use when someone shares a resume or LinkedIn export to add a person to the expertise knowledge base, or asks to add documents or public work to an existing profile.
-license: MIT
+license: Apache-2.0
 metadata:
   author: Bastean AI
-  version: "0.1.3"
+  version: "0.1.4"
   framework: "Who to Ask 0.1"
 ---
 

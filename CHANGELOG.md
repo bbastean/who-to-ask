@@ -1,7 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.1.4 (2026-12-16)
 
+- License changed from MIT to the Apache License 2.0. Added a `NOTICE` file crediting Brian Bastean, Bastean AI Consulting; updated the license field in plugin.json and each skill, the README and the framework doc. Versions 0.1.3 and earlier stay under MIT for copies obtained then.
 - The README and docs no longer carry setup or shell commands, which the Claude directory's automated review turns away. Setup steps now live in each GitHub release's notes, and docs/maintaining.md describes the maintenance steps in words.
 
 ## 0.1.3 (2026-12-15)

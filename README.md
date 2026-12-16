@@ -103,4 +103,6 @@ Who to Ask is published by [Bastean AI](https://bastean.com), which helps organi
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Created by Brian Bastean, PharmD, RPh, MBA, Founder and Managing Director of Bastean AI Consulting ([bastean.com](https://bastean.com)). Licensed under the Apache License 2.0: you may use, modify and share it, including commercially. Copies and adaptations must keep the license and the attribution in `NOTICE`, and modified files must say they were changed. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+Versions 0.1.3 and earlier were released under the MIT License. Copies obtained under those versions keep those terms.
