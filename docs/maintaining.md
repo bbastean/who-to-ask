@@ -10,13 +10,13 @@ The canonical reference files are in `shared/`. Each skill keeps its own copy in
 - `shared/taxonomy-rules.md` goes to all five skills.
 - `shared/question-bank.md` goes to the interview and maintain skills.
 
-## Build the skill zips
+## Package the skills one by one
 
-Some tools take one skill at a time as a zip file (Claude.ai's skill settings, or the Gemini app). Sync the references first. Then make one zip per folder in `skills/`, named after the folder, with the folder itself at the top level of the zip. Keep the zips in `dist/`, which git ignores, and attach them to each GitHub release.
+Some tools take one skill at a time as a single compressed file (the skill settings in the Claude apps, or the Gemini app). Sync the references first. Then compress each folder in `skills/` into its own file, named after the folder, with the folder itself at the top level. Keep those files in `dist/`, which git ignores, and attach them to each GitHub release.
 
 ## Before a release
 
 - Raise `version` in `.claude-plugin/plugin.json` and in each skill's `SKILL.md` metadata.
 - Move the Unreleased notes in `CHANGELOG.md` under the new version.
 - Run Claude Code's plugin validator on the repository root.
-- Put the setup steps for Claude Code, Claude.ai and other assistants in the release notes, since the README links there.
+- Put the setup steps for Claude Code, the Claude apps and other assistants in the release notes, since the README links there.
