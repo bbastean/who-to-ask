@@ -147,7 +147,7 @@ role: Senior Operations Manager
 team: Operations
 relationship: employee
 status: active
-contact: dana.ortiz@example.com
+contact: Team chat (Dana Ortiz)
 location: Denver (US Mountain time)
 years_experience: 14
 domains: [Operations & Supply Chain, Finance & Accounting]

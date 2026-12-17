@@ -58,7 +58,7 @@ Why:
 - Renegotiated the three largest supplier contracts after a 20% price increase [interview 2026-03]
 - Six years in contract manufacturing before joining, so knows the supplier side [resume]
 Gaps: Nothing on international suppliers.
-Reach: dana.ortiz@example.com. Open to quick questions and process reviews; prefers a short message with context first.
+Reach: team chat (Dana Ortiz). Open to quick questions and process reviews; prefers a short message with context first.
 ```
 
 For each person:

@@ -39,4 +39,4 @@ Changes to this policy are made in this repository, so the full history is in th
 
 ## Contact
 
-Questions or concerns: open an issue at https://github.com/bbastean/who-to-ask/issues, or contact Bastean AI through https://bastean.com.
+Questions or concerns: open an issue in the who-to-ask repository on GitHub, or contact Bastean AI through its website. Both are linked from the README.
