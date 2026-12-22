@@ -6,6 +6,7 @@
 - The README and docs no longer carry setup or shell commands, which the Claude directory's automated review turns away. Setup steps now live in each GitHub release's notes, and docs/maintaining.md describes the maintenance steps in words.
 - Removed web addresses from the plugin's text outside the README, which the directory's automated review turns away once a plugin is live: the example contact is now a team chat handle instead of an email address, PRIVACY.md points to the README for links, and docs/maintaining.md no longer names a website.
 - Rewrote the format examples without code blocks, which the directory's automated review also turns away in a live plugin's updates. Folder layouts are now nested lists, file examples are set off with a > at the start of each line, and placeholders use [square brackets] instead of angle brackets. The profile and taxonomy formats themselves are unchanged.
+- File names in the plugin's text now carry a folder (`./taxonomy.md`, `profiles/dana-ortiz.md`), because the directory's review reads a bare lowercase name such as taxonomy.md as a web address.
 
 ## 0.1.3 (2026-12-15)
 

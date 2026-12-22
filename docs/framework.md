@@ -49,25 +49,25 @@ It is not a document management system, a wiki of procedures, or an HR performan
 
 - `knowledge-base/`
   - `README.md`: How this knowledge base works, who maintains it
-  - `taxonomy.md`: The organization's expertise vocabulary (Section 5)
+  - `./taxonomy.md`: The organization's expertise vocabulary (Section 5)
   - `profiles/`
-    - `dana-ortiz.md`: One file per person, approved by them
-    - `sam-lee.md`
+    - `profiles/dana-ortiz.md`: One file per person, approved by them
+    - `profiles/sam-lee.md`
     - `...`
   - `drafts/`: Profiles waiting for the person's approval
   - `sources/`: Optional; raw inputs, one folder per person
     - `dana-ortiz/`
-      - `resume-2026-03.pdf`
-      - `linkedin-2026-03.pdf`
-      - `interview-2026-03-14.md`
+      - `sources/dana-ortiz/resume-2026-03.pdf`
+      - `sources/dana-ortiz/linkedin-2026-03.pdf`
+      - `sources/dana-ortiz/interview-2026-03-14.md`
   - `requests/`: Optional; log of "who knows" questions and outcomes
   - `templates/`
-    - `profile-template.md`
-    - `consent-template.md`
+    - `templates/profile-template.md`
+    - `templates/consent-template.md`
 
 The `sources` folder is optional because it often holds the most sensitive material (full interview transcripts). Some organizations will keep it in a restricted location separate from the profiles, or delete transcripts once the profile is approved. Section 9 covers this.
 
-File names use the person's name in lowercase with hyphens. If two people share a name, add a distinguishing word (`sam-lee-finance.md`).
+File names use the person's name in lowercase with hyphens. If two people share a name, add a distinguishing word (`profiles/sam-lee-finance.md`).
 
 ## 4. The knowledge profile
 
@@ -88,8 +88,8 @@ Required fields are marked. Everything else is optional and can be dropped if an
 | `contact` | | text | Preferred way to reach them (work email, chat handle). Never personal phone numbers unless the person asks |
 | `location` | | text | City or time zone, if it matters for the work |
 | `years_experience` | | number | Total years of professional experience |
-| `domains` | Yes | list | Tier 1 areas from `taxonomy.md` |
-| `specialties` | | list | Tier 2 areas from `taxonomy.md` |
+| `domains` | Yes | list | Tier 1 areas from `./taxonomy.md` |
+| `specialties` | | list | Tier 2 areas from `./taxonomy.md` |
 | `experience_tags` | | list | Tier 3: short, specific statements of things they have done |
 | `external_relationships` | | list | Types of outside organizations they have worked with directly (e.g. "state regulators", "enterprise retail buyers") |
 | `languages` | | list | Spoken languages, with level if relevant |
@@ -214,7 +214,7 @@ The taxonomy is a shared vocabulary that keeps profiles consistent enough to sea
 | 2. Specialties | Specific areas inside a domain | Controlled list that grows through review | Revenue recognition |
 | 3. Experience tags | Specific things a person has done | Free text, written per person | Led the switch to a new revenue standard across 12 product lines |
 
-Tiers 1 and 2 live in `taxonomy.md`. Tier 3 lives only in profiles, because it describes individual experience and would be unmanageable as a central list.
+Tiers 1 and 2 live in `./taxonomy.md`. Tier 3 lives only in profiles, because it describes individual experience and would be unmanageable as a central list.
 
 ### 5.2 Starter domains
 
@@ -237,7 +237,7 @@ The framework ships with a general starter list. It is a starting point, not a s
 
 The last entry matters more than it looks. In most organizations the most valuable expertise is industry-specific: knowing how a particular regulator thinks, how a certain customer segment buys, how a specific material behaves. Generic domains cannot capture that, so each organization should add its own industry domains and specialties early.
 
-### 5.3 Format of taxonomy.md
+### 5.3 Format of the taxonomy file
 
 Each Tier 2 entry has a name, a one-line definition, and aliases. Aliases are the main thing that makes plain-text search work, because they catch the different words people use for the same thing.
 
@@ -326,7 +326,7 @@ Whatever the source, Claude follows the same rules when drafting:
 
 1. Use only what the sources say. Do not fill gaps with plausible guesses.
 2. Mark every claim with its source (Section 4.3).
-3. Use existing taxonomy terms where they fit. Propose new Tier 2 terms in `taxonomy.md` under "Pending suggestions" instead of inventing them inside the profile.
+3. Use existing taxonomy terms where they fit. Propose new Tier 2 terms in `./taxonomy.md` under "Pending suggestions" instead of inventing them inside the profile.
 4. Write experience tags as specific statements with a verb and an outcome, under about 20 words each.
 5. Leave out anything sensitive: health, family, compensation, performance ratings, and confidential details of customers or deals.
 6. Produce a draft for the person to review. Nothing is shared until they approve it.
@@ -366,7 +366,7 @@ Claude must not invent expertise that is not in a profile, and must not rank peo
 
 All of these work within a standard Claude subscription. Exact limits depend on the plan and change over time, so treat the numbers below as rough guidance and check current plan details.
 
-- **Claude Projects.** Upload the profiles and `taxonomy.md` as project knowledge and ask questions in chat. Simplest option for small teams. Profiles must be re-uploaded when they change.
+- **Claude Projects.** Upload the profiles and `./taxonomy.md` as project knowledge and ask questions in chat. Simplest option for small teams. Profiles must be re-uploaded when they change.
 - **Claude with folder access (Cowork or Claude Code).** Claude reads the `knowledge-base` folder directly, so it always sees the latest files and can also write profiles back. Best fit for the plugin.
 - **Obsidian.** The folder works as an Obsidian vault as-is. Frontmatter fields become filterable properties, so people can also browse without Claude.
 - **Notion.** Profiles import as pages and frontmatter maps to database properties. Retrieval then runs through Claude's Notion connector. Round-tripping edits back to Markdown is clumsier than the other options.
@@ -542,14 +542,14 @@ These describe what Claude should produce from each source. The skills contain t
 
 **B.1 From a resume or LinkedIn export**
 
-Input: one resume or export, the current `taxonomy.md`, and the existing profile if there is one.
+Input: one resume or export, the current `./taxonomy.md`, and the existing profile if there is one.
 
 Output: a draft or update to the profile, with:
 
 - career history (organization, role, dates, two or three concrete responsibilities each)
 - credentials, education, and public work, with where each one appeared
 - Tier 1 and Tier 2 terms, using existing taxonomy terms where they fit, marked `[inferred]`
-- proposed new Tier 2 terms, added to "Pending suggestions" in `taxonomy.md`, not to the profile
+- proposed new Tier 2 terms, added to "Pending suggestions" in `./taxonomy.md`, not to the profile
 - experience tags only where the document states a specific accomplishment
 - a list of conflicts with the existing profile or between documents, for the person to resolve
 
@@ -557,7 +557,7 @@ Rules: no invented accomplishments, no skill-level judgments, no personal detail
 
 **B.2 From an interview or transcript**
 
-Input: the transcript or chat, the current `taxonomy.md`, and any existing profile.
+Input: the transcript or chat, the current `./taxonomy.md`, and any existing profile.
 
 Output: a full profile draft, with:
 
@@ -574,7 +574,7 @@ Rules: quote the person's own words for advice and key claims where possible; st
 
 **B.3 Match answer**
 
-Input: a request, the profiles, and `taxonomy.md`.
+Input: a request, the profiles, and `./taxonomy.md`.
 
 Output: as described in Section 7.2: up to five people with fit, cited reasons, gaps, and contact notes, or a clear "no good match" with the missing expertise named.
 

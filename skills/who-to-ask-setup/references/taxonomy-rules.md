@@ -6,11 +6,11 @@ The taxonomy is the shared vocabulary that keeps profiles searchable. Without it
 
 | Tier | Describes | Managed how | Lives in |
 |---|---|---|---|
-| 1. Domains | Broad areas of work | Fixed list of 8 to 15, changed rarely | `taxonomy.md` |
-| 2. Specialties | Specific areas inside a domain | Controlled list that grows through review | `taxonomy.md` |
+| 1. Domains | Broad areas of work | Fixed list of 8 to 15, changed rarely | `./taxonomy.md` |
+| 2. Specialties | Specific areas inside a domain | Controlled list that grows through review | `./taxonomy.md` |
 | 3. Experience tags | Specific things one person has done | Free text, per person | Profiles only |
 
-## Format of taxonomy.md
+## Format of the taxonomy file
 
 In the example below, each line starts with > only to set it apart from these instructions. The real file has no >.
 
@@ -39,14 +39,14 @@ Names of domains and specialties never contain a colon, because profiles list th
 
 ## Using the taxonomy when writing a profile
 
-- Put Tier 1 terms in `domains` and Tier 2 terms in `specialties`, spelled exactly as in `taxonomy.md`.
+- Put Tier 1 terms in `domains` and Tier 2 terms in `specialties`, spelled exactly as in `./taxonomy.md`.
 - If a person's expertise fits an existing term under a different word, use the existing term. Their word may be worth adding as an alias; propose it under Pending suggestions.
 - If nothing fits, add a proposed term under `## Pending suggestions` with definition, aliases, date, and whose profile prompted it. Do not put unapproved terms in the profile's `specialties`; describe the expertise in experience tags and the body until the term is approved.
 - Never create a new Tier 1 domain on your own. Suggest it to the taxonomy owner.
 
 ## Starter domains
 
-Use these if the knowledge base has no `taxonomy.md` yet. They are a starting point. Most organizations rename, merge, or replace some of them.
+Use these if the knowledge base has no `./taxonomy.md` yet. They are a starting point. Most organizations rename, merge, or replace some of them.
 
 - Strategy & Leadership
 - Finance & Accounting

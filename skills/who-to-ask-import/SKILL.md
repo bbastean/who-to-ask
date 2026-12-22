@@ -19,7 +19,7 @@ References in this skill's folder:
 
 ## Before you start
 
-1. **Find the knowledge base.** Look for a folder with `taxonomy.md` and `profiles/`. If none exists, offer `who-to-ask-setup`, or use the starter domains in `references/taxonomy-rules.md`.
+1. **Find the knowledge base.** Look for a folder with `./taxonomy.md` and `profiles/`. If none exists, offer `who-to-ask-setup`, or use the starter domains in `references/taxonomy-rules.md`.
 2. **Check for an existing profile** in `profiles/` or `drafts/`. If there is one, you are updating it. Read it first.
 3. **Check consent.** Ask whether the person agreed to have a profile built from these documents and processed by an AI tool. Record the consent date, version, and scope. If the person is adding their own documents, their request is enough for a draft; remind them the organization's consent form still applies before sharing.
 
@@ -39,7 +39,7 @@ From each document:
 - **Credentials.** Certifications, licenses, degrees, with issuer and year where stated.
 - **Public work.** Publications, talks, patents, projects, with where each one appeared.
 - **Experience tags.** Only where the document states a specific accomplishment with an outcome ("Cut month-end close from 10 days to 4"). Generic duties ("responsible for vendor relationships") are not tags.
-- **Taxonomy terms.** Map roles and responsibilities to Tier 1 domains and Tier 2 specialties, using existing terms. Map only what the documents show as substantial and fairly recent: usually two or three domains and three to six specialties. A short or long-past role is career history, not a specialty. Mark these mappings `[inferred]` in the body, since nobody has confirmed them yet. Put proposed new specialties in `taxonomy.md` under `## Pending suggestions`, not in the profile.
+- **Taxonomy terms.** Map roles and responsibilities to Tier 1 domains and Tier 2 specialties, using existing terms. Map only what the documents show as substantial and fairly recent: usually two or three domains and three to six specialties. A short or long-past role is career history, not a specialty. Mark these mappings `[inferred]` in the body, since nobody has confirmed them yet. Put proposed new specialties in `./taxonomy.md` under `## Pending suggestions`, not in the profile.
 - **Languages and location**, only if stated.
 
 Leave out anything listed under "What never goes in a profile" in `references/profile-format.md`, plus home address, personal phone, date of birth, photos, and references' contact details.
