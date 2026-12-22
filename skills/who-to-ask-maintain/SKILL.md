@@ -76,7 +76,7 @@ For the taxonomy owner.
 
 1. List each entry under `## Pending suggestions` with how many profiles it came from.
 2. For each, recommend approve, merge into an existing term (as an alias), or reject, with one line of reasoning. Look for near-duplicates of existing terms first.
-3. After the owner decides, move approved terms under their domain, add merged terms as aliases, delete rejected ones, and update every profile that used the old wording. Renaming a term in a profile needs no approval. Adding a newly approved term to someone's approved profile is a content change: suggest it, and make it only with that person's OK. Update "Last reviewed" at the top of `taxonomy.md`.
+3. After the owner decides, move approved terms under their domain, add merged terms as aliases, delete rejected ones, and update every profile that used the old wording. Renaming a term in a profile needs no approval. Adding a newly approved term to someone's approved profile is a content change: suggest it, and make it only with that person's OK. Update "Last reviewed" at the top of `./taxonomy.md`.
 4. Also report specialties no profile uses, and specialties used by so many profiles they may need splitting. Recommend, don't change, unless the owner says so.
 
 Never add or remove a Tier 1 domain without the owner's explicit say-so.

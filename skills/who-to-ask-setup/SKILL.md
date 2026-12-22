@@ -16,14 +16,14 @@ The finished folder looks like this:
 
 - `knowledge-base/`
   - `README.md`
-  - `taxonomy.md`
+  - `./taxonomy.md`
   - `profiles/`
   - `drafts/`
   - `requests/`: (optional)
   - `sources/`: (optional; keep restricted)
   - `templates/`
-    - `profile-template.md`
-    - `consent-template.md`
+    - `templates/profile-template.md`
+    - `templates/consent-template.md`
 
 Templates for every file are in this skill's `assets/` folder. Taxonomy rules are in `references/taxonomy-rules.md`.
 
@@ -65,7 +65,7 @@ Show the draft and ask for changes. Then stop and wait for their reply before St
 Ask where to create the folder if it isn't clear. Then create:
 
 - `README.md` from `assets/kb-readme-template.md`, filled in with the answers from Step 1. Keep the "not for performance reviews" rule; do not remove or soften it.
-- `taxonomy.md` from the agreed draft, with owner and today's date.
+- `./taxonomy.md` from the agreed draft, with owner and today's date.
 - `templates/profile-template.md` copied from `assets/profile-template.md`.
 - `templates/consent-template.md` from `assets/consent-template.md`, with the organization's name, the people who can see profiles, the retention period, and the contact for removal filled in. Leave the "draft only" note at the top.
 - Empty `profiles/` and `drafts/` folders. Some tools don't keep empty folders; if so, put a one-line `README.md` in each saying what it is for.

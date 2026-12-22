@@ -28,7 +28,7 @@ This folder records what people here know, so anyone can find the right person t
 
 - `profiles/` approved profiles, one per person
 - `drafts/` profiles waiting for the person's approval (not used in searches)
-- `taxonomy.md` the shared expertise vocabulary
+- `./taxonomy.md` the shared expertise vocabulary
 - `templates/` profile and consent templates
 - `requests/` optional log of "who knows" questions and whether they were answered
 - `sources/` optional raw inputs; keep restricted

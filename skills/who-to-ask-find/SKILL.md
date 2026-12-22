@@ -34,7 +34,7 @@ If you can't find a knowledge base folder, ask where it is. If profiles were upl
 ## How to search
 
 1. **Restate the need in one line.** Ask one clarifying question only if the request is too vague to search ("who knows about systems?"). Otherwise go ahead.
-2. **Expand the terms.** Read `taxonomy.md`. Find the domains and specialties that fit the request and collect their aliases. Add obvious related words of your own.
+2. **Expand the terms.** Read `./taxonomy.md`. Find the domains and specialties that fit the request and collect their aliases. Add obvious related words of your own.
 3. **Find candidates.** With 100 profiles or fewer, read the frontmatter of every profile. With more, search the files for the expanded terms first (use whatever search tool you have), then read the frontmatter of the hits. Look at `domains`, `specialties`, `experience_tags`, `external_relationships`, and `credentials`.
 4. **Read the full profile of every plausible candidate.** Stories and Deep expertise often hold the best evidence, and requests described as problems match stories best.
 5. **Filter by status.** Leave out `inactive` and `departed` people unless the asker says to include them. Include `limited` people with their `status_note`. If a departed person's `status_note` names a successor for this topic, mention the successor.
@@ -103,4 +103,4 @@ If the asker later says whether it helped, update the outcome.
 - Rank only on relevance to the request. Never on seniority, title, age, gender, ethnicity, location (unless the asker says location matters for the work), or anything else unrelated to the need.
 - Profiles are for finding people to ask, not for evaluating them. If asked to rank people for performance, pay, promotion, or layoffs, decline and say the profiles weren't collected for that and aren't reliable for it.
 - Don't reveal the contents of `sources/`, and don't quote `avoid` reasons beyond what's needed to steer the request.
-- Don't name people whose profiles are only in `drafts/`, including names that appear in `taxonomy.md` pending suggestions. If a draft clearly matches, you may say that a relevant profile is waiting for approval and suggest asking the maintainer.
+- Don't name people whose profiles are only in `drafts/`, including names that appear in `./taxonomy.md` pending suggestions. If a draft clearly matches, you may say that a relevant profile is waiting for approval and suggest asking the maintainer.

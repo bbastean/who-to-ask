@@ -28,7 +28,7 @@ Also work out who you are talking to: the person being profiled, or someone (a c
 
 ## Before you start
 
-1. **Find the knowledge base.** Look for a folder with `taxonomy.md` and `profiles/`. If there isn't one, offer to set one up with `who-to-ask-setup`, or carry on using the starter domains in `references/taxonomy-rules.md` and save the profile wherever the person chooses.
+1. **Find the knowledge base.** Look for a folder with `./taxonomy.md` and `profiles/`. If there isn't one, offer to set one up with `who-to-ask-setup`, or carry on using the starter domains in `references/taxonomy-rules.md` and save the profile wherever the person chooses.
 2. **Check for an existing profile** in `profiles/` or `drafts/`. If one exists, this is an update: read it first and don't re-ask what it already covers well. For a short update, `who-to-ask-maintain` (check-in) is usually a better fit.
 3. **Check consent.** Ask whether the person has agreed to the organization's consent terms, and get the date, the consent version, and what it covers (profile, AI processing, who can see it, recording, public research). If there is no consent and the person is profiling themselves, the opening statement plus their yes is enough to proceed with a draft, and record `scope: [profile, ai-processing]` with today's date and version `"chat-opening"`; remind them the organization's consent form still applies before the profile is shared. If someone is processing a transcript for another person and can't confirm consent, stop and point them to `templates/consent-template.md`.
 4. **Suggest a human interviewer when it matters.** If the person is about to retire or leave, or is someone many people depend on, say once that a colleague running the conversation on a call (with transcription on) often gets more, because they can read hesitation and push for detail in a way that feels natural. Offer to produce a printable interview guide from the question bank for that colleague, then process the transcript afterwards. If they'd rather continue with you, continue.
@@ -59,7 +59,7 @@ Follow `references/profile-format.md` exactly. Output a full profile with:
 - Things they know that most people don't
 - Working with them, plus `open_to`, `avoid`, and `contact`
 - experience tags: specific, verb plus outcome, under about 20 words, only for things they actually described
-- domains and specialties using existing taxonomy terms, and only terms the person's own answers support; new terms proposed in `taxonomy.md` under `## Pending suggestions` (see `references/taxonomy-rules.md`), not in the profile. Frontmatter can't carry source markers, so list every domain and specialty the person didn't name themselves in Follow-up questions for them to confirm. Fewer, well-supported terms beat a long list the person has to prune
+- domains and specialties using existing taxonomy terms, and only terms the person's own answers support; new terms proposed in `./taxonomy.md` under `## Pending suggestions` (see `references/taxonomy-rules.md`), not in the profile. Frontmatter can't carry source markers, so list every domain and specialty the person didn't name themselves in Follow-up questions for them to confirm. Fewer, well-supported terms beat a long list the person has to prune
 - Career history and Credentials only as far as the interview covered them; `who-to-ask-import` can fill these from a resume
 - a Follow-up questions section for anything vague, contradictory, or missing
 - a Change log line: `- YYYY-MM-DD: Drafted from interview.`

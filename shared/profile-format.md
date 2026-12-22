@@ -6,14 +6,16 @@ This is the reference for every Who to Ask profile. Skills that write or read pr
 
 - `knowledge-base/`
   - `README.md`: How this knowledge base works and who maintains it
-  - `taxonomy.md`: The organization's expertise vocabulary
+  - `./taxonomy.md`: The organization's expertise vocabulary
   - `profiles/`: Approved profiles, one file per person
   - `drafts/`: Profiles waiting for the person's approval
   - `sources/`: Optional, often restricted: raw inputs, one folder per person
   - `requests/`: Optional: log of "who knows" questions and outcomes
-  - `templates/`: profile-template.md, consent-template.md
+  - `templates/`: `templates/profile-template.md`, `templates/consent-template.md`
 
-File names are the person's name in lowercase with hyphens: `dana-ortiz.md`. If two people share a name, add a distinguishing word: `sam-lee-finance.md`. The same name is used for the person's folder under `sources/`.
+Paths in these references are relative to the knowledge base folder, so `./taxonomy.md` is the taxonomy file at its top level.
+
+File names are the person's name in lowercase with hyphens: `profiles/dana-ortiz.md`. If two people share a name, add a distinguishing word: `profiles/sam-lee-finance.md`. The same name is used for the person's folder under `sources/`.
 
 A profile stays in `drafts/` until the person approves it. Only then does it move to `profiles/`. Nothing in `drafts/` is used to answer "who knows" questions.
 
@@ -34,8 +36,8 @@ The frontmatter has to stay valid YAML, or tools that read it will fail. Two rul
 | `contact` | | Preferred work contact. Never a personal phone number unless the person asks |
 | `location` | | City or time zone, if it matters |
 | `years_experience` | | Number |
-| `domains` | yes | Tier 1 terms from `taxonomy.md` |
-| `specialties` | | Tier 2 terms from `taxonomy.md` |
+| `domains` | yes | Tier 1 terms from `./taxonomy.md` |
+| `specialties` | | Tier 2 terms from `./taxonomy.md` |
 | `experience_tags` | | Tier 3: specific things they have done (rules below) |
 | `external_relationships` | | Kinds of outside organizations they have worked with directly |
 | `languages` | | Spoken languages, with level if relevant |
@@ -86,7 +88,7 @@ Health, family details, compensation, performance ratings, disciplinary matters,
 
 1. Use only what the sources say. Do not fill gaps with plausible guesses.
 2. Mark every claim with its source.
-3. Use existing taxonomy terms. Propose new Tier 2 terms in `taxonomy.md` under `## Pending suggestions`, never inside the profile.
+3. Use existing taxonomy terms. Propose new Tier 2 terms in `./taxonomy.md` under `## Pending suggestions`, never inside the profile.
 4. Do not judge skill levels. Record what the person did and said; the reader decides.
 5. The person reviews and approves before the profile leaves `drafts/`.
 

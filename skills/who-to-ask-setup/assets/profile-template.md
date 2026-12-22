@@ -8,8 +8,8 @@ status_note:             # required when status is not active
 contact:
 location:
 years_experience:
-domains: []              # Tier 1 terms from taxonomy.md
-specialties: []          # Tier 2 terms from taxonomy.md
+domains: []              # Tier 1 terms from ./taxonomy.md
+specialties: []          # Tier 2 terms from ./taxonomy.md
 experience_tags: []      # specific things they have done: verb + outcome, under ~20 words
 external_relationships: []
 languages: []
