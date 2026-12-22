@@ -47,25 +47,23 @@ It is not a document management system, a wiki of procedures, or an HR performan
 
 ## 3. How the files are organized
 
-```
-knowledge-base/
-├── README.md              How this knowledge base works, who maintains it
-├── taxonomy.md            The organization's expertise vocabulary (Section 5)
-├── profiles/
-│   ├── dana-ortiz.md      One file per person, approved by them
-│   ├── sam-lee.md
-│   └── ...
-├── drafts/                Profiles waiting for the person's approval
-├── sources/               Optional; raw inputs, one folder per person
-│   └── dana-ortiz/
-│       ├── resume-2026-03.pdf
-│       ├── linkedin-2026-03.pdf
-│       └── interview-2026-03-14.md
-├── requests/              Optional; log of "who knows" questions and outcomes
-└── templates/
-    ├── profile-template.md
-    └── consent-template.md
-```
+- `knowledge-base/`
+  - `README.md`: How this knowledge base works, who maintains it
+  - `taxonomy.md`: The organization's expertise vocabulary (Section 5)
+  - `profiles/`
+    - `dana-ortiz.md`: One file per person, approved by them
+    - `sam-lee.md`
+    - `...`
+  - `drafts/`: Profiles waiting for the person's approval
+  - `sources/`: Optional; raw inputs, one folder per person
+    - `dana-ortiz/`
+      - `resume-2026-03.pdf`
+      - `linkedin-2026-03.pdf`
+      - `interview-2026-03-14.md`
+  - `requests/`: Optional; log of "who knows" questions and outcomes
+  - `templates/`
+    - `profile-template.md`
+    - `consent-template.md`
 
 The `sources` folder is optional because it often holds the most sensitive material (full interview transcripts). Some organizations will keep it in a restricted location separate from the profiles, or delete transcripts once the profile is approved. Section 9 covers this.
 
@@ -119,7 +117,7 @@ The body uses fixed headings so Claude and people can both find things quickly.
 
 **Career history.** Brief list of roles, organizations, and dates. Pulled mainly from the resume or LinkedIn.
 
-**Credentials and public work.** Certifications, publications, talks, patents, open-source work, with links where available.
+**Credentials and public work.** Certifications, publications, talks, patents, open-source work, with where each one appeared.
 
 **Working with them.** How they like to be approached, what they are open to, what they would rather avoid, availability notes.
 
@@ -131,7 +129,7 @@ Each claim in the body should be traceable. The convention is a short source mar
 
 - `[interview 2026-03]` for something the person said
 - `[resume]`, `[linkedin]` for documents they provided
-- `[public: <link>]` for public records
+- `[public: where it appeared]` for public records
 - `[inferred]` for something Claude concluded but nobody stated directly
 
 `[inferred]` claims should be rare, and the person should confirm or delete them during review. A profile that is mostly inference is a guess, not a record.
@@ -140,69 +138,69 @@ Self-reported expertise is still self-reported. The framework does not try to ve
 
 ### 4.4 Example profile (fictional)
 
-```markdown
----
-name: Dana Ortiz
-role: Senior Operations Manager
-team: Operations
-relationship: employee
-status: active
-contact: Team chat (Dana Ortiz)
-location: Denver (US Mountain time)
-years_experience: 14
-domains: [Operations & Supply Chain, Finance & Accounting]
-specialties: [Vendor management, Inventory planning, Process redesign]
-experience_tags:
-  - Moved a 40-person warehouse team from paper picking to handheld scanners with no shipping downtime
-  - Renegotiated three largest supplier contracts after a 20% price increase
-  - Built the first rolling 13-week cash forecast for operations
-external_relationships: [freight carriers, contract manufacturers]
-languages: [English, Spanish (fluent)]
-credentials: [APICS CPIM]
-open_to: [quick questions, process reviews, mentoring]
-avoid: [IT system administration]
-sources:
-  - {type: interview, date: 2026-03-14}
-  - {type: resume, date: 2026-03-02}
-  - {type: linkedin, date: 2026-03-02}
-consent: {date: 2026-03-01, version: "1.0", scope: [profile, interview-recording, ai-processing, internal-sharing]}
-reviewed_by_person: 2026-03-20
-last_updated: 2026-03-20
-next_review: 2026-09-20
----
+In the example below, each line starts with > only to set it apart from these instructions. The real file has no >.
 
-## Summary
-Dana runs day-to-day operations for the company's two warehouses and is the
-person to ask about supplier negotiations, inventory planning, and getting a
-team through a process change without losing output. Before joining, Dana
-spent six years in contract manufacturing, so also knows the supplier side of
-the table. [resume] [interview 2026-03]
-
-## Deep expertise
-**Supplier negotiation.** Led every major supplier renegotiation since 2022...
-
-## Stories
-**Price shock from three suppliers at once (2024).**
-Situation: ... What made it hard: ... What Dana did: ... Result: ...
-Advice: "Get your usage data in order before the first call. Suppliers
-assume you don't know your own volumes." [interview 2026-03]
-
-## Things Dana knows that most people don't
-...
-
-## Career history
-...
-
-## Credentials and public work
-...
-
-## Working with Dana
-Prefers a short message with context first, then a call if needed...
-
-## Change log
-- 2026-03-20: Profile approved by Dana.
-- 2026-03-14: Built from interview, resume, LinkedIn export.
-```
+> ---
+> name: Dana Ortiz
+> role: Senior Operations Manager
+> team: Operations
+> relationship: employee
+> status: active
+> contact: Team chat (Dana Ortiz)
+> location: Denver (US Mountain time)
+> years_experience: 14
+> domains: [Operations & Supply Chain, Finance & Accounting]
+> specialties: [Vendor management, Inventory planning, Process redesign]
+> experience_tags:
+>   - Moved a 40-person warehouse team from paper picking to handheld scanners with no shipping downtime
+>   - Renegotiated three largest supplier contracts after a 20% price increase
+>   - Built the first rolling 13-week cash forecast for operations
+> external_relationships: [freight carriers, contract manufacturers]
+> languages: [English, Spanish (fluent)]
+> credentials: [APICS CPIM]
+> open_to: [quick questions, process reviews, mentoring]
+> avoid: [IT system administration]
+> sources:
+>   - {type: interview, date: 2026-03-14}
+>   - {type: resume, date: 2026-03-02}
+>   - {type: linkedin, date: 2026-03-02}
+> consent: {date: 2026-03-01, version: "1.0", scope: [profile, interview-recording, ai-processing, internal-sharing]}
+> reviewed_by_person: 2026-03-20
+> last_updated: 2026-03-20
+> next_review: 2026-09-20
+> ---
+>
+> ## Summary
+> Dana runs day-to-day operations for the company's two warehouses and is the
+> person to ask about supplier negotiations, inventory planning, and getting a
+> team through a process change without losing output. Before joining, Dana
+> spent six years in contract manufacturing, so also knows the supplier side of
+> the table. [resume] [interview 2026-03]
+>
+> ## Deep expertise
+> **Supplier negotiation.** Led every major supplier renegotiation since 2022...
+>
+> ## Stories
+> **Price shock from three suppliers at once (2024).**
+> Situation: ... What made it hard: ... What Dana did: ... Result: ...
+> Advice: "Get your usage data in order before the first call. Suppliers
+> assume you don't know your own volumes." [interview 2026-03]
+>
+> ## Things Dana knows that most people don't
+> ...
+>
+> ## Career history
+> ...
+>
+> ## Credentials and public work
+> ...
+>
+> ## Working with Dana
+> Prefers a short message with context first, then a call if needed...
+>
+> ## Change log
+> - 2026-03-20: Profile approved by Dana.
+> - 2026-03-14: Built from interview, resume, LinkedIn export.
 
 ## 5. The expertise taxonomy
 
@@ -243,17 +241,17 @@ The last entry matters more than it looks. In most organizations the most valuab
 
 Each Tier 2 entry has a name, a one-line definition, and aliases. Aliases are the main thing that makes plain-text search work, because they catch the different words people use for the same thing.
 
-```markdown
-## Finance & Accounting
+In the example below, each line starts with > only to set it apart from these instructions. The real file has no >.
 
-### Revenue recognition
-Definition: Deciding when and how revenue is recorded under the applicable accounting standards.
-Aliases: rev rec, ASC 606, IFRS 15, revenue accounting
-
-### Cash forecasting
-Definition: Short- and medium-term projection of cash in and out.
-Aliases: cash flow forecast, 13-week cash, liquidity planning
-```
+> ## Finance & Accounting
+>
+> ### Revenue recognition
+> Definition: Deciding when and how revenue is recorded under the applicable accounting standards.
+> Aliases: rev rec, ASC 606, IFRS 15, revenue accounting
+>
+> ### Cash forecasting
+> Definition: Short- and medium-term projection of cash in and out.
+> Aliases: cash flow forecast, 13-week cash, liquidity planning
 
 A final section, `## Pending suggestions`, holds new Tier 2 terms that Claude proposed during profile building. They sit there until a taxonomy owner approves, merges, or rejects them.
 
@@ -320,7 +318,7 @@ Either is fine. Scraping LinkedIn or using its API is not part of this framework
 
 ### 6.4 Public research
 
-Optional. Claude (with web search) or a coordinator looks for published articles, conference talks, patents, standards committee work, open-source contributions, and similar public records. Only work clearly attributable to the person goes in, with a link. Ask the person before doing this: some people are fine with it, others find it intrusive even when the material is public.
+Optional. Claude (with web search) or a coordinator looks for published articles, conference talks, patents, standards committee work, open-source contributions, and similar public records. Only work clearly attributable to the person goes in, with where it appeared. Ask the person before doing this: some people are fine with it, others find it intrusive even when the material is public.
 
 ### 6.5 Turning sources into a profile
 
@@ -549,7 +547,7 @@ Input: one resume or export, the current `taxonomy.md`, and the existing profile
 Output: a draft or update to the profile, with:
 
 - career history (organization, role, dates, two or three concrete responsibilities each)
-- credentials, education, and public work with links
+- credentials, education, and public work, with where each one appeared
 - Tier 1 and Tier 2 terms, using existing taxonomy terms where they fit, marked `[inferred]`
 - proposed new Tier 2 terms, added to "Pending suggestions" in `taxonomy.md`, not to the profile
 - experience tags only where the document states a specific accomplishment
@@ -572,7 +570,7 @@ Output: a full profile draft, with:
 - Tier 1 and Tier 2 terms and proposed new terms, as in B.1
 - a short list of follow-up questions for anything vague or contradictory
 
-Rules: quote the person's own words for advice and key claims where possible; strip anything listed in Section 9.3; mark everything `[interview <date>]`.
+Rules: quote the person's own words for advice and key claims where possible; strip anything listed in Section 9.3; mark everything `[interview [date]]`.
 
 **B.3 Match answer**
 

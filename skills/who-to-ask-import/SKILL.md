@@ -27,7 +27,7 @@ References in this skill's folder:
 
 - **Resume or CV**, in PDF, Word, or pasted text.
 - **LinkedIn profile PDF** (from the "Save to PDF" option on the person's own profile) or **LinkedIn data export** (from the person's account settings). The person provides these themselves. Do not scrape LinkedIn or try to reach it through an API: scraping breaks LinkedIn's terms, and its API needs partner approval.
-- **Public work.** Articles, talks, patents, standards committee work, open-source contributions. Only search for these if the person agrees (some people find it intrusive even when the material is public) and record `public-research` in the consent scope. Include only work clearly attributable to this person, with a link. If you can't search the web, ask the person for links.
+- **Public work.** Articles, talks, patents, standards committee work, open-source contributions. Only search for these if the person agrees (some people find it intrusive even when the material is public) and record `public-research` in the consent scope. Include only work clearly attributable to this person, with where it appeared. If you can't search the web, ask the person where to find it.
 
 If a file can't be read, say so and ask for another format or pasted text.
 
@@ -37,7 +37,7 @@ From each document:
 
 - **Career history.** Organization, role, years, and two or three concrete responsibilities per role.
 - **Credentials.** Certifications, licenses, degrees, with issuer and year where stated.
-- **Public work.** Publications, talks, patents, projects, with links.
+- **Public work.** Publications, talks, patents, projects, with where each one appeared.
 - **Experience tags.** Only where the document states a specific accomplishment with an outcome ("Cut month-end close from 10 days to 4"). Generic duties ("responsible for vendor relationships") are not tags.
 - **Taxonomy terms.** Map roles and responsibilities to Tier 1 domains and Tier 2 specialties, using existing terms. Map only what the documents show as substantial and fairly recent: usually two or three domains and three to six specialties. A short or long-past role is career history, not a specialty. Mark these mappings `[inferred]` in the body, since nobody has confirmed them yet. Put proposed new specialties in `taxonomy.md` under `## Pending suggestions`, not in the profile.
 - **Languages and location**, only if stated.
@@ -61,7 +61,7 @@ Follow `references/profile-format.md`.
 - Follow-up questions: conflicts, plus "Confirm or correct the domains and specialties marked [inferred]"
 - Change log: `- YYYY-MM-DD: Drafted from resume / LinkedIn export / public research.`
 
-Save it to `drafts/<file-name>.md`.
+Save it to `drafts/[file-name].md`.
 
 **Update to an existing profile.** Add new roles, credentials, and public work. Don't remove or rewrite interview-sourced content; where a document contradicts it, add a follow-up question. Add the new document to `sources`, update `last_updated`, and add a Change log line. If the profile was already approved, show the person the changes and get their OK before saving to `profiles/`; if they aren't available, save the updated version to `drafts/` and leave the approved one in place.
 
@@ -73,7 +73,7 @@ Tell them plainly that a document-only profile will rarely be the one that gets 
 
 ## Storing the documents
 
-Save the source documents under `sources/<file-name>/` only if the knowledge base keeps sources and consent covers it. Name them by type and date: `resume-YYYY-MM.pdf`, `linkedin-YYYY-MM.pdf`.
+Save the source documents under `sources/[file-name]/` only if the knowledge base keeps sources and consent covers it. Name them by type and date: `resume-YYYY-MM.pdf`, `linkedin-YYYY-MM.pdf`.
 
 ## Working with files
 

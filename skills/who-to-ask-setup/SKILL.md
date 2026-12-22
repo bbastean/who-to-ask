@@ -14,18 +14,16 @@ You are helping someone start a knowledge base that records what the people in t
 
 The finished folder looks like this:
 
-```
-knowledge-base/
-├── README.md
-├── taxonomy.md
-├── profiles/
-├── drafts/
-├── requests/        (optional)
-├── sources/         (optional; keep restricted)
-└── templates/
-    ├── profile-template.md
-    └── consent-template.md
-```
+- `knowledge-base/`
+  - `README.md`
+  - `taxonomy.md`
+  - `profiles/`
+  - `drafts/`
+  - `requests/`: (optional)
+  - `sources/`: (optional; keep restricted)
+  - `templates/`
+    - `profile-template.md`
+    - `consent-template.md`
 
 Templates for every file are in this skill's `assets/` folder. Taxonomy rules are in `references/taxonomy-rules.md`.
 
