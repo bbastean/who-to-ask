@@ -12,28 +12,28 @@ The taxonomy is the shared vocabulary that keeps profiles searchable. Without it
 
 ## Format of taxonomy.md
 
-```markdown
-# Expertise taxonomy
+In the example below, each line starts with > only to set it apart from these instructions. The real file has no >.
 
-Owner: <name>. Last reviewed: YYYY-MM-DD.
-
-## Finance & Accounting
-
-### Revenue recognition
-Definition: Deciding when and how revenue is recorded under the applicable accounting standards.
-Aliases: rev rec, ASC 606, IFRS 15, revenue accounting
-
-### Cash forecasting
-Definition: Short- and medium-term projection of cash in and out.
-Aliases: cash flow forecast, 13-week cash, liquidity planning
-
-## Pending suggestions
-
-### <Proposed term> (under <Domain>)
-Definition: <one line>
-Aliases: <comma-separated>
-Proposed: YYYY-MM-DD, from the profile of <name>
-```
+> # Expertise taxonomy
+>
+> Owner: [name]. Last reviewed: YYYY-MM-DD.
+>
+> ## Finance & Accounting
+>
+> ### Revenue recognition
+> Definition: Deciding when and how revenue is recorded under the applicable accounting standards.
+> Aliases: rev rec, ASC 606, IFRS 15, revenue accounting
+>
+> ### Cash forecasting
+> Definition: Short- and medium-term projection of cash in and out.
+> Aliases: cash flow forecast, 13-week cash, liquidity planning
+>
+> ## Pending suggestions
+>
+> ### [Proposed term] (under [Domain])
+> Definition: [one line]
+> Aliases: [comma-separated]
+> Proposed: YYYY-MM-DD, from the profile of [name]
 
 Names of domains and specialties never contain a colon, because profiles list them in YAML. Each Tier 1 domain is a `##` heading. Each Tier 2 specialty is a `###` heading under its domain, with a one-line definition and aliases. Aliases do most of the work in search, because they catch the different words people use for the same thing: abbreviations, older names, vendor names, the words customers use.
 

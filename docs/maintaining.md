@@ -1,6 +1,6 @@
 # Maintaining Who to Ask
 
-The Claude directory accepts only plain text, JSON, YAML and images from this repository, and its automated review turns away shell commands, so these steps are written out in words.
+The Claude directory accepts only plain text, JSON, YAML and images from this repository, and its automated review is strict about the text it accepts, so these steps are written out in words.
 
 ## Keep the shared references in sync
 
@@ -19,4 +19,4 @@ Some tools take one skill at a time as a single compressed file (the skill setti
 - Raise `version` in `.claude-plugin/plugin.json` and in each skill's `SKILL.md` metadata.
 - Move the Unreleased notes in `CHANGELOG.md` under the new version.
 - Run Claude Code's plugin validator on the repository root.
-- Put the setup steps for Claude Code, the Claude apps and other assistants in the release notes, since the README links there.
+- Put the setup steps for Claude Code, the Claude apps and other assistants in the release notes, since the README points there.

@@ -4,16 +4,14 @@ This is the reference for every Who to Ask profile. Skills that write or read pr
 
 ## Where profiles live
 
-```
-knowledge-base/
-├── README.md          How this knowledge base works and who maintains it
-├── taxonomy.md        The organization's expertise vocabulary
-├── profiles/          Approved profiles, one file per person
-├── drafts/            Profiles waiting for the person's approval
-├── sources/           Optional, often restricted: raw inputs, one folder per person
-├── requests/          Optional: log of "who knows" questions and outcomes
-└── templates/         profile-template.md, consent-template.md
-```
+- `knowledge-base/`
+  - `README.md`: How this knowledge base works and who maintains it
+  - `taxonomy.md`: The organization's expertise vocabulary
+  - `profiles/`: Approved profiles, one file per person
+  - `drafts/`: Profiles waiting for the person's approval
+  - `sources/`: Optional, often restricted: raw inputs, one folder per person
+  - `requests/`: Optional: log of "who knows" questions and outcomes
+  - `templates/`: profile-template.md, consent-template.md
 
 File names are the person's name in lowercase with hyphens: `dana-ortiz.md`. If two people share a name, add a distinguishing word: `sam-lee-finance.md`. The same name is used for the person's folder under `sources/`.
 
@@ -58,10 +56,10 @@ Use these headings, in this order. Leave a heading out only if there is nothing 
 - `## Summary`: three to five sentences, third person, plain language. Who they are professionally and what they are the go-to person for.
 - `## Deep expertise`: the two or three areas with the most hands-on knowledge. One short paragraph each, bold lead-in with the area name, then evidence: what they did, how often, at what scale, how recently.
 - `## Stories`: specific situations. Each story has a bold title with a year, then Situation, What made it hard, What they did, Result, Advice. Advice uses the person's own words in quotes where possible.
-- `## Things <first name> knows that most people don't`: niche skills, unusual combinations, institutional knowledge.
+- `## Things [first name] knows that most people don't`: niche skills, unusual combinations, institutional knowledge.
 - `## Career history`: one line per role: organization, role, years, and one or two concrete responsibilities.
-- `## Credentials and public work`: certifications, publications, talks, patents, open-source work, with links.
-- `## Working with <first name>`: how to approach them, what they welcome, what to avoid, availability.
+- `## Credentials and public work`: certifications, publications, talks, patents, open-source work, with where each one appeared.
+- `## Working with [first name]`: how to approach them, what they welcome, what to avoid, availability.
 - `## Follow-up questions`: only in drafts. Questions for the person about anything vague or contradictory. Remove when answered.
 - `## Change log`: one line per change, newest first: `- YYYY-MM-DD: what changed (source).`
 
@@ -71,7 +69,7 @@ Every claim in the body ends with a marker for where it came from:
 
 - `[interview YYYY-MM]` something the person said in an interview, check-in, or written answers
 - `[resume]`, `[linkedin]` documents they provided
-- `[public: <link>]` a public record
+- `[public: where it appeared]` a public record
 - `[inferred]` something you concluded that nobody stated directly
 
 Keep `[inferred]` rare. The person confirms each one during review, after which it takes the marker of whatever confirmed it (usually `[interview YYYY-MM]`), or it is deleted. An approved profile should have no `[inferred]` markers left except taxonomy mappings the person has explicitly accepted.
@@ -94,46 +92,46 @@ Health, family details, compensation, performance ratings, disciplinary matters,
 
 ## Short example
 
-```markdown
----
-name: Dana Ortiz
-role: Senior Operations Manager
-team: Operations
-relationship: employee
-status: active
-contact: Team chat (Dana Ortiz)
-location: Denver (US Mountain time)
-years_experience: 14
-domains: [Operations & Supply Chain, Finance & Accounting]
-specialties: [Vendor management, Inventory planning, Process redesign]
-experience_tags:
-  - Moved a 40-person warehouse team from paper picking to handheld scanners with no shipping downtime
-  - Renegotiated the three largest supplier contracts after a 20% price increase
-external_relationships: [freight carriers, contract manufacturers]
-languages: [English, Spanish (fluent)]
-credentials: [APICS CPIM]
-open_to: [quick questions, process reviews, mentoring]
-avoid: [IT system administration]
-sources:
-  - {type: interview, date: 2026-03-14}
-  - {type: resume, date: 2026-03-02}
-consent: {date: 2026-03-01, version: "1.0", scope: [profile, ai-processing, internal-sharing]}
-reviewed_by_person: 2026-03-20
-last_updated: 2026-03-20
-next_review: 2026-09-20
----
+In the example below, each line starts with > only to set it apart from these instructions. The real file has no >.
 
-## Summary
-Dana runs day-to-day operations for the company's two warehouses and is the
-person to ask about supplier negotiations, inventory planning, and getting a
-team through a process change without losing output. [interview 2026-03]
-
-## Stories
-**Price increases from three suppliers at once (2024).**
-Situation: ... What made it hard: ... What Dana did: ... Result: ...
-Advice: "Get your usage data in order before the first call. Suppliers
-assume you don't know your own volumes." [interview 2026-03]
-
-## Change log
-- 2026-03-20: Approved by Dana (interview, resume).
-```
+> ---
+> name: Dana Ortiz
+> role: Senior Operations Manager
+> team: Operations
+> relationship: employee
+> status: active
+> contact: Team chat (Dana Ortiz)
+> location: Denver (US Mountain time)
+> years_experience: 14
+> domains: [Operations & Supply Chain, Finance & Accounting]
+> specialties: [Vendor management, Inventory planning, Process redesign]
+> experience_tags:
+>   - Moved a 40-person warehouse team from paper picking to handheld scanners with no shipping downtime
+>   - Renegotiated the three largest supplier contracts after a 20% price increase
+> external_relationships: [freight carriers, contract manufacturers]
+> languages: [English, Spanish (fluent)]
+> credentials: [APICS CPIM]
+> open_to: [quick questions, process reviews, mentoring]
+> avoid: [IT system administration]
+> sources:
+>   - {type: interview, date: 2026-03-14}
+>   - {type: resume, date: 2026-03-02}
+> consent: {date: 2026-03-01, version: "1.0", scope: [profile, ai-processing, internal-sharing]}
+> reviewed_by_person: 2026-03-20
+> last_updated: 2026-03-20
+> next_review: 2026-09-20
+> ---
+>
+> ## Summary
+> Dana runs day-to-day operations for the company's two warehouses and is the
+> person to ask about supplier negotiations, inventory planning, and getting a
+> team through a process change without losing output. [interview 2026-03]
+>
+> ## Stories
+> **Price increases from three suppliers at once (2024).**
+> Situation: ... What made it hard: ... What Dana did: ... Result: ...
+> Advice: "Get your usage data in order before the first call. Suppliers
+> assume you don't know your own volumes." [interview 2026-03]
+>
+> ## Change log
+> - 2026-03-20: Approved by Dana (interview, resume).

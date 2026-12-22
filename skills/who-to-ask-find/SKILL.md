@@ -52,21 +52,21 @@ Use exactly one of the three labels per person, never a mix such as "stretch to 
 
 Start with one line restating the need. Then up to five people, best first:
 
-```
-**Dana Ortiz**, Senior Operations Manager, Operations. Fit: strong
-Why:
-- Renegotiated the three largest supplier contracts after a 20% price increase [interview 2026-03]
-- Six years in contract manufacturing before joining, so knows the supplier side [resume]
-Gaps: Nothing on international suppliers.
-Reach: team chat (Dana Ortiz). Open to quick questions and process reviews; prefers a short message with context first.
-```
+In the example below, each line starts with > only to set it apart from these instructions. Your answer has no >.
+
+> **Dana Ortiz**, Senior Operations Manager, Operations. Fit: strong
+> Why:
+> - Renegotiated the three largest supplier contracts after a 20% price increase [interview 2026-03]
+> - Six years in contract manufacturing before joining, so knows the supplier side [resume]
+> Gaps: Nothing on international suppliers.
+> Reach: team chat (Dana Ortiz). Open to quick questions and process reviews; prefers a short message with context first.
 
 For each person:
 
 - **Why:** two or three specific reasons, quoting or closely paraphrasing the profile, each with the profile's own source marker. A reason is something the profile says. Don't extend it into what the person "may know" or "could probably help with"; if that is all you have, they are a stretch at most, and the reason is the stated fact.
 - **Gaps:** anything relevant to the request that the profile doesn't show.
 - **Reach:** contact, plus anything from `open_to`, `avoid`, or Working with them that bears on this request. If the request falls under their `avoid` list, say so and rank them lower.
-- **Stale:** if `next_review` has passed, add "Profile last reviewed <date>; may be out of date."
+- **Stale:** if `next_review` has passed, add "Profile last reviewed [date]; may be out of date."
 
 Then:
 
@@ -91,9 +91,9 @@ Present this as a short table or list, then two or three sentences on what stand
 
 If the knowledge base has a `requests/` folder, offer once per conversation to log the request. Append to `requests/YYYY-MM.md`:
 
-```
-- YYYY-MM-DD | need: <one line, no confidential details> | suggested: <names> | best fit: strong/partial/stretch/none | outcome: <filled in later, if known>
-```
+In the example below, each line starts with > only to set it apart from these instructions. The real log line has no >.
+
+> - YYYY-MM-DD | need: [one line, no confidential details] | suggested: [names] | best fit: strong/partial/stretch/none | outcome: [filled in later, if known]
 
 If the asker later says whether it helped, update the outcome.
 

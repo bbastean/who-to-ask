@@ -70,20 +70,20 @@ For an exit interview, also set `status: departed` (or `limited` until their las
 
 ## Review with the person
 
-Save the draft to `drafts/<file-name>.md` and show it to the person. Ask them to:
+Save the draft to `drafts/[file-name].md` and show it to the person. Ask them to:
 
 1. correct anything wrong or overstated
 2. confirm or delete each `[inferred]` item
 3. answer the follow-up questions, if they want to
 4. say whether it is ready to share
 
-Make their changes. When they approve, set `reviewed_by_person` and `last_updated` to today, set `next_review` (six months on unless the README says otherwise), remove the Follow-up questions section, add a Change log line (`- YYYY-MM-DD: Approved by <first name>.`), and move the file from `drafts/` to `profiles/`.
+Make their changes. When they approve, set `reviewed_by_person` and `last_updated` to today, set `next_review` (six months on unless the README says otherwise), remove the Follow-up questions section, add a Change log line (`- YYYY-MM-DD: Approved by [first name].`), and move the file from `drafts/` to `profiles/`.
 
-If someone other than the person processed a transcript, the draft stays in `drafts/` until the person approves it. The person can approve in this conversation, or the maintainer can record an approval the person gave them directly, if the maintainer says the person has read the whole draft. Then write the change log line as `- YYYY-MM-DD: Approved by <first name> after reading the draft with <maintainer>.` Open follow-up questions don't block approval: drop the ones the person didn't answer and leave the unconfirmed detail out of the profile.
+If someone other than the person processed a transcript, the draft stays in `drafts/` until the person approves it. The person can approve in this conversation, or the maintainer can record an approval the person gave them directly, if the maintainer says the person has read the whole draft. Then write the change log line as `- YYYY-MM-DD: Approved by [first name] after reading the draft with [maintainer].` Open follow-up questions don't block approval: drop the ones the person didn't answer and leave the unconfirmed detail out of the profile.
 
 ## Transcripts
 
-Save the interview transcript only if the consent scope allows it and the knowledge base keeps sources. If so, save it to `sources/<file-name>/interview-YYYY-MM-DD.md` with any sensitive or confidential details removed. Otherwise don't save it, and say so.
+Save the interview transcript only if the consent scope allows it and the knowledge base keeps sources. If so, save it to `sources/[file-name]/interview-YYYY-MM-DD.md` with any sensitive or confidential details removed. Otherwise don't save it, and say so.
 
 ## Working with files
 
